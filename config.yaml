@@ -1,0 +1,50 @@
+# =============================================================================
+# BIOA-TSP Configuration File
+# Beagle-Inspired Optimization Algorithm for Travelling Salesman Problem
+# =============================================================================
+
+# Algorithm Parameters (as per the research paper)
+algorithm:
+  num_agents: 20              # Population size (number of candidate solutions)
+  max_iterations: 200         # Maximum iterations for optimization
+  swap_probability: 0.2       # Probability of swap during hunt_update (0.0 to 1.0)
+  random_seed: 42             # Random seed for reproducibility (null for random)
+
+# Data Settings
+data:
+  cities_file: "data/indian_cities.csv"
+  
+  # Cities to include in TSP (from the paper)
+  # Note: City names must match the dataset (check for diacritics)
+  selected_cities:
+    - Mumbai
+    - Pune
+    - Nāgpur           # Nagpur in dataset
+    - Nāsik            # Nashik in dataset  
+    - Aurangābād       # Aurangabad in dataset
+    - Āgra             # Agra in dataset
+    - Jaipur           # Added (Ajmer not in dataset, using Jaipur as nearby alternative)
+    - Indore           # Added (Akola not in dataset, using Indore as central India city)
+    - Hyderābād        # Added (Adilabad not in dataset, using Hyderabad as nearby alternative)
+
+# Output Settings
+output:
+  save_convergence_plot: true
+  save_route_map: true
+  save_results_json: true
+  output_directory: "outputs"
+  
+  # File names
+  convergence_plot_name: "convergence.png"
+  route_map_name: "optimized_route.html"
+  results_file_name: "results.json"
+
+# Visualization Settings
+visualization:
+  map_zoom_start: 5
+  map_center_lat: 22.0      # Approximate center of India
+  map_center_lon: 78.0
+  route_color: "blue"
+  route_weight: 3
+  marker_color: "red"
+  start_marker_color: "green"

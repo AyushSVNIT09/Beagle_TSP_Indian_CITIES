@@ -1,0 +1,35 @@
+======================================================================
+BIOA-TSP PERFORMANCE REPORT
+Beagle-Inspired Optimization Algorithm for TSP
+======================================================================
+
+PROBLEM INSTANCE
+----------------------------------------
+Number of cities: 9
+Cities: Mumbai, Pune, Nāgpur, Nāsik, Aurangābād, Āgra, Jaipur, Indore, Hyderābād
+
+ALGORITHM PARAMETERS
+----------------------------------------
+Number of agents: 20
+Max iterations: 200
+Swap probability: 0.2
+
+STATISTICAL RESULTS (10 trials)
+----------------------------------------
+Best distance:   3031.85 km
+Worst distance:  3267.01 km
+Mean distance:   3109.55 ± 89.90 km
+Median distance: 3065.02 km
+Mean runtime:    0.0161 ± 0.0002 seconds
+
+COMPARISON WITH BASELINES
+----------------------------------------
+Random Search (best/100): 3684.85 km (+21.54% vs BIOA)
+Nearest Neighbor:         3791.26 km (+25.05% vs BIOA)
+BIOA:                     3031.85 km (baseline)
+
+BEST TOUR FOUND
+----------------------------------------
+Route: Pune → Mumbai → Nāsik → Aurangābād → Indore → Jaipur → Āgra → Nāgpur → Hyderābād → Pune
+
+======================================================================

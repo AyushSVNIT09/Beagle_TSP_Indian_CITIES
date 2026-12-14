@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b3d029acb787ed3aeb92937fbf42f4c6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b3d029acb787ed3aeb92937fbf42f4c6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b3d029acb787ed3aeb92937fbf42f4c6 = L.map(
+                "map_b3d029acb787ed3aeb92937fbf42f4c6",
+                {
+                    center: [21.420222222222222, 75.89627777777778],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ec01e06a4d0ebe8ad57d448841eefd8e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ec01e06a4d0ebe8ad57d448841eefd8e.addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var tile_layer_5f1f604e9f6fa18377076c9ffe5faf85 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5f1f604e9f6fa18377076c9ffe5faf85.addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var tile_layer_1ebac245c28dd5f7e627a36343175d28 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1ebac245c28dd5f7e627a36343175d28.addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var poly_line_bfa55a595f07d59c16876202a8fc6d20 = L.polyline(
+                [[18.5203, 73.8567], [17.3617, 78.4747], [21.1497, 79.0806], [22.7167, 75.8472], [26.9, 75.8], [27.18, 78.02], [19.88, 75.32], [19.9975, 73.7898], [19.0761, 72.8775], [18.5203, 73.8567]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+        var popup_a1499eae6bd609ae629ab9f622519aa7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fa8728f7218b574b4791a322ee47b13 = $(`<div id="html_1fa8728f7218b574b4791a322ee47b13" style="width: 100.0%; height: 100.0%;">BIOA Optimized Route: 3267.01 km</div>`)[0];
+                popup_a1499eae6bd609ae629ab9f622519aa7.setContent(html_1fa8728f7218b574b4791a322ee47b13);
+            
+        
+
+        poly_line_bfa55a595f07d59c16876202a8fc6d20.bindPopup(popup_a1499eae6bd609ae629ab9f622519aa7)
+        ;
+
+        
+    
+    
+            var marker_8680528654faf6575ba53f17d145786a = L.marker(
+                [18.5203, 73.8567],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_0271823c711fc5456ec8ea787b2b9d24 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0c979b5648af67b0b09d01f2e9d134a0 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_095fd669c4319e6dd26dbd735acb97d0 = $(`<div id="html_095fd669c4319e6dd26dbd735acb97d0" style="width: 100.0%; height: 100.0%;"><b>START: Pune</b><br>Order: 1<br>State: Mahārāshtra<br>Lat: 18.5203<br>Lon: 73.8567</div>`)[0];
+                popup_0c979b5648af67b0b09d01f2e9d134a0.setContent(html_095fd669c4319e6dd26dbd735acb97d0);
+            
+        
+
+        marker_8680528654faf6575ba53f17d145786a.bindPopup(popup_0c979b5648af67b0b09d01f2e9d134a0)
+        ;
+
+        
+    
+    
+            marker_8680528654faf6575ba53f17d145786a.bindTooltip(
+                `<div>
+                     1. Pune
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8680528654faf6575ba53f17d145786a.setIcon(icon_0271823c711fc5456ec8ea787b2b9d24);
+            
+    
+            var marker_b512195bfc5bc79065850c6e75bbc448 = L.marker(
+                [17.3617, 78.4747],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_02af52f444bf739225c64fcfe22ab521 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ffc8eaf49c215a88e78c8c94323789d = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_ec48b2a96cd02387b23a037b6346df4b = $(`<div id="html_ec48b2a96cd02387b23a037b6346df4b" style="width: 100.0%; height: 100.0%;"><b>Hyderābād</b><br>Order: 2<br>State: Telangāna<br>Lat: 17.3617<br>Lon: 78.4747</div>`)[0];
+                popup_1ffc8eaf49c215a88e78c8c94323789d.setContent(html_ec48b2a96cd02387b23a037b6346df4b);
+            
+        
+
+        marker_b512195bfc5bc79065850c6e75bbc448.bindPopup(popup_1ffc8eaf49c215a88e78c8c94323789d)
+        ;
+
+        
+    
+    
+            marker_b512195bfc5bc79065850c6e75bbc448.bindTooltip(
+                `<div>
+                     2. Hyderābād
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b512195bfc5bc79065850c6e75bbc448.setIcon(icon_02af52f444bf739225c64fcfe22ab521);
+            
+    
+            var marker_a2a41942f312e244f514c72b40d5733f = L.marker(
+                [21.1497, 79.0806],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_1e0e02233c19cbc11b549b35dd85b306 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73f86f3966402ff44ddb19df567e56ee = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_fd5c29bee321e11b46266eaeab2b86ec = $(`<div id="html_fd5c29bee321e11b46266eaeab2b86ec" style="width: 100.0%; height: 100.0%;"><b>Nāgpur</b><br>Order: 3<br>State: Mahārāshtra<br>Lat: 21.1497<br>Lon: 79.0806</div>`)[0];
+                popup_73f86f3966402ff44ddb19df567e56ee.setContent(html_fd5c29bee321e11b46266eaeab2b86ec);
+            
+        
+
+        marker_a2a41942f312e244f514c72b40d5733f.bindPopup(popup_73f86f3966402ff44ddb19df567e56ee)
+        ;
+
+        
+    
+    
+            marker_a2a41942f312e244f514c72b40d5733f.bindTooltip(
+                `<div>
+                     3. Nāgpur
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a2a41942f312e244f514c72b40d5733f.setIcon(icon_1e0e02233c19cbc11b549b35dd85b306);
+            
+    
+            var marker_2dbd5ebfd52d09b3c622d74d58bed602 = L.marker(
+                [22.7167, 75.8472],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_c045210fbad3c5ea49d6b9bb72ed6672 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf8e11cbf9934b5b8af7a0f209adec5d = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_e6db4f9bd543b10f5b7ca6a7361ad538 = $(`<div id="html_e6db4f9bd543b10f5b7ca6a7361ad538" style="width: 100.0%; height: 100.0%;"><b>Indore</b><br>Order: 4<br>State: Madhya Pradesh<br>Lat: 22.7167<br>Lon: 75.8472</div>`)[0];
+                popup_cf8e11cbf9934b5b8af7a0f209adec5d.setContent(html_e6db4f9bd543b10f5b7ca6a7361ad538);
+            
+        
+
+        marker_2dbd5ebfd52d09b3c622d74d58bed602.bindPopup(popup_cf8e11cbf9934b5b8af7a0f209adec5d)
+        ;
+
+        
+    
+    
+            marker_2dbd5ebfd52d09b3c622d74d58bed602.bindTooltip(
+                `<div>
+                     4. Indore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2dbd5ebfd52d09b3c622d74d58bed602.setIcon(icon_c045210fbad3c5ea49d6b9bb72ed6672);
+            
+    
+            var marker_c778eba32ff1f2494bf2edfdcab16978 = L.marker(
+                [26.9, 75.8],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_49134ed714dd58e6d43b6218a2889df0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8884dada65b9e92c917ef5f3153b6d23 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_e4ac692642e326b579d6cb5e08cc8f17 = $(`<div id="html_e4ac692642e326b579d6cb5e08cc8f17" style="width: 100.0%; height: 100.0%;"><b>Jaipur</b><br>Order: 5<br>State: Rājasthān<br>Lat: 26.9000<br>Lon: 75.8000</div>`)[0];
+                popup_8884dada65b9e92c917ef5f3153b6d23.setContent(html_e4ac692642e326b579d6cb5e08cc8f17);
+            
+        
+
+        marker_c778eba32ff1f2494bf2edfdcab16978.bindPopup(popup_8884dada65b9e92c917ef5f3153b6d23)
+        ;
+
+        
+    
+    
+            marker_c778eba32ff1f2494bf2edfdcab16978.bindTooltip(
+                `<div>
+                     5. Jaipur
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c778eba32ff1f2494bf2edfdcab16978.setIcon(icon_49134ed714dd58e6d43b6218a2889df0);
+            
+    
+            var marker_52e48451715f5d355e11cfdd0599efab = L.marker(
+                [27.18, 78.02],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_e07ac52dc6ed0066c176948f8fc9cfda = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_23cca1cc1f7c4cd973247ad34ffc5b07 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_4e6e2821216eb3bb2a10b1f1f148a12b = $(`<div id="html_4e6e2821216eb3bb2a10b1f1f148a12b" style="width: 100.0%; height: 100.0%;"><b>Āgra</b><br>Order: 6<br>State: Uttar Pradesh<br>Lat: 27.1800<br>Lon: 78.0200</div>`)[0];
+                popup_23cca1cc1f7c4cd973247ad34ffc5b07.setContent(html_4e6e2821216eb3bb2a10b1f1f148a12b);
+            
+        
+
+        marker_52e48451715f5d355e11cfdd0599efab.bindPopup(popup_23cca1cc1f7c4cd973247ad34ffc5b07)
+        ;
+
+        
+    
+    
+            marker_52e48451715f5d355e11cfdd0599efab.bindTooltip(
+                `<div>
+                     6. Āgra
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_52e48451715f5d355e11cfdd0599efab.setIcon(icon_e07ac52dc6ed0066c176948f8fc9cfda);
+            
+    
+            var marker_78abed7f25da5dbcc3a1a25b990b95f6 = L.marker(
+                [19.88, 75.32],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_6f6d1a770e220ccee208c4802d808ffb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2d87e4d97cdea2619491f9a62c83ec19 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_e1c5a691ae9c9859de43dfe4b20b96e0 = $(`<div id="html_e1c5a691ae9c9859de43dfe4b20b96e0" style="width: 100.0%; height: 100.0%;"><b>Aurangābād</b><br>Order: 7<br>State: Mahārāshtra<br>Lat: 19.8800<br>Lon: 75.3200</div>`)[0];
+                popup_2d87e4d97cdea2619491f9a62c83ec19.setContent(html_e1c5a691ae9c9859de43dfe4b20b96e0);
+            
+        
+
+        marker_78abed7f25da5dbcc3a1a25b990b95f6.bindPopup(popup_2d87e4d97cdea2619491f9a62c83ec19)
+        ;
+
+        
+    
+    
+            marker_78abed7f25da5dbcc3a1a25b990b95f6.bindTooltip(
+                `<div>
+                     7. Aurangābād
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_78abed7f25da5dbcc3a1a25b990b95f6.setIcon(icon_6f6d1a770e220ccee208c4802d808ffb);
+            
+    
+            var marker_313deb197b3612e6bef38a40abb20b1d = L.marker(
+                [19.9975, 73.7898],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_7ac8b5b226cf6c078b569460ab90fd13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b4eeacb8a8366d1d05a43d6263406e2 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_7aa4895c526804bd6803c57e9d7e5c11 = $(`<div id="html_7aa4895c526804bd6803c57e9d7e5c11" style="width: 100.0%; height: 100.0%;"><b>Nāsik</b><br>Order: 8<br>State: Mahārāshtra<br>Lat: 19.9975<br>Lon: 73.7898</div>`)[0];
+                popup_3b4eeacb8a8366d1d05a43d6263406e2.setContent(html_7aa4895c526804bd6803c57e9d7e5c11);
+            
+        
+
+        marker_313deb197b3612e6bef38a40abb20b1d.bindPopup(popup_3b4eeacb8a8366d1d05a43d6263406e2)
+        ;
+
+        
+    
+    
+            marker_313deb197b3612e6bef38a40abb20b1d.bindTooltip(
+                `<div>
+                     8. Nāsik
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_313deb197b3612e6bef38a40abb20b1d.setIcon(icon_7ac8b5b226cf6c078b569460ab90fd13);
+            
+    
+            var marker_df9d64bad9c27a74d945b70ae8084303 = L.marker(
+                [19.0761, 72.8775],
+                {
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+    
+            var icon_583274a2a4f3f800aefa86cb87106d93 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0376aea1bd4e192970acf5dfccaf5b02 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_604157ff2049e306dd88d0dac82bd983 = $(`<div id="html_604157ff2049e306dd88d0dac82bd983" style="width: 100.0%; height: 100.0%;"><b>Mumbai</b><br>Order: 9<br>State: Mahārāshtra<br>Lat: 19.0761<br>Lon: 72.8775</div>`)[0];
+                popup_0376aea1bd4e192970acf5dfccaf5b02.setContent(html_604157ff2049e306dd88d0dac82bd983);
+            
+        
+
+        marker_df9d64bad9c27a74d945b70ae8084303.bindPopup(popup_0376aea1bd4e192970acf5dfccaf5b02)
+        ;
+
+        
+    
+    
+            marker_df9d64bad9c27a74d945b70ae8084303.bindTooltip(
+                `<div>
+                     9. Mumbai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df9d64bad9c27a74d945b70ae8084303.setIcon(icon_583274a2a4f3f800aefa86cb87106d93);
+            
+    
+            var layer_control_f1edaaeb6993280466eae14db66d189a_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_ec01e06a4d0ebe8ad57d448841eefd8e,
+                    "Light Map" : tile_layer_5f1f604e9f6fa18377076c9ffe5faf85,
+                    "Dark Map" : tile_layer_1ebac245c28dd5f7e627a36343175d28,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_f1edaaeb6993280466eae14db66d189a = L.control.layers(
+                layer_control_f1edaaeb6993280466eae14db66d189a_layers.base_layers,
+                layer_control_f1edaaeb6993280466eae14db66d189a_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+
+        
+    
+            L.control.fullscreen(
+                {
+  "position": "topleft",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_b3d029acb787ed3aeb92937fbf42f4c6);
+        
+</script>
+</html>

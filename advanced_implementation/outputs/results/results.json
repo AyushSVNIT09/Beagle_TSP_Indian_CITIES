@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-03-31T02:11:18.001919",
+  "algorithm": "BIOA (Beagle-Inspired Optimization Algorithm)",
+  "problem": "Travelling Salesman Problem",
+  "parameters": {
+    "num_agents": 20,
+    "max_iterations": 200,
+    "swap_probability": 0.2,
+    "random_seed": 42
+  },
+  "results": {
+    "best_distance_km": 3267.01,
+    "execution_time_seconds": 0.0156,
+    "initial_distance_km": 3684.85,
+    "improvement_km": 417.84,
+    "improvement_percent": 11.34,
+    "num_cities": 9
+  },
+  "best_tour": {
+    "indices": [
+      1,
+      8,
+      2,
+      7,
+      6,
+      5,
+      4,
+      3,
+      0
+    ],
+    "cities": [
+      "Pune",
+      "Hyderābād",
+      "Nāgpur",
+      "Indore",
+      "Jaipur",
+      "Āgra",
+      "Aurangābād",
+      "Nāsik",
+      "Mumbai"
+    ],
+    "route_description": "Pune → Hyderābād → Nāgpur → Indore → Jaipur → Āgra → Aurangābād → Nāsik → Mumbai → Pune"
+  }
+}
